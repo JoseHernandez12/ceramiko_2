@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <title>CERAMIKOS | Revestimientos de Lujo & Arquitectura</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+    <!-- Fuentes e Iconos -->
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Librería de Animación AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=1.1"></head>
+
+<body>
+
+    <!-- Navegación -->
+   <!-- Navegación -->
+    <nav class="navbar navbar-expand-lg fixed-top bg-white shadow-sm">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center text-dark fw-bold" href="#">
+                <img src="img/avatar_positivo.jpg" alt="Logo Ceramikos" style="height: 40px; width: auto;" onerror="this.src='https://via.placeholder.com/60x60?text=C'">
+                <span class="ms-2 d-none d-sm-inline">CERAMIKOS</span>
+            </a>
+
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-controls="navMain" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMain">
+                <ul class="navbar-nav ms-auto text-uppercase fw-bold align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#nosotros">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Productos
+                        </a>
+                        <ul class="dropdown-menu shadow-sm border-0" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="feature.html">Revestimientos</a></li>
+                            <li><a class="dropdown-item" href="feature.html">Cerámicas</a></li>
+                            <li><a class="dropdown-item" href="feature.html">Porcelanatos</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#promo">Promos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#faq">Preguntas</a></li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-btn-contact" href="#contacto">Contáctanos</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Inicio (Hero) - CON PARALLAX -->
+<section id="inicio" class="hero p-0" style="position: relative; overflow: hidden; background: #121212; height: 100vh;">
+    
+    <div id="bannerCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" style="position: absolute; width: 100%; height: 100%; z-index: 1;">
+        
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#bannerCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#bannerCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#bannerCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+
+        <div class="carousel-inner" style="height: 100%;">
+            <div class="carousel-item active" style="height: 100%;">
+                <img src="img/Banner1.jpg" class="d-block w-100" alt="Revestimientos Elegantes" style="height: 100%; object-fit: cover; opacity: 0.6;">
+            </div>
+            
+            <div class="carousel-item" style="height: 100%;">
+                <img src="img/Banner2.jpg" class="d-block w-100" alt="Innovación en Cerámica" style="height: 100%; object-fit: cover; opacity: 0.6;">
+            </div>
+            
+            <div class="carousel-item" style="height: 100%;">
+                <img src="img/Banner3.jpg" class="d-block w-100" alt="Estilo Ceramikos" style="height: 100%; object-fit: cover; opacity: 0.6;">
+            </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#bannerCarousel" data-bs-slide="prev" style="z-index: 3;">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#bannerCarousel" data-bs-slide="next" style="z-index: 3;">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Siguiente</span>
+        </button>
+    </div>
+
+    <div class="container d-flex flex-column justify-content-center align-items-center text-center" 
+         data-aos="zoom-out" 
+         data-aos-duration="1500" 
+         style="position: relative; z-index: 2; height: 100%; pointer-events: none;">
+        
+        <div style="pointer-events: auto;">
+            <h1>Ceramikos</h1>
+            <p>ESTILO • INNOVACIÓN • ELEGANCIA</p>
+            <div class="mt-5">
+                <a href="#galeria" class="btn-lux">Explorar Colecciones</a>
+            </div>
+        </div>
+    </div>
+
+</section>
+   <section id="servicios" class="bg-light">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Servicios Especializados</h2>
+                <p>Brindamos soluciones integrales que van desde la concepción del diseño hasta la instalación final.</p>
+            </div>
+            <div class="row g-4 text-center">
+                <div class="col-md-4" data-aos="fade-up">
+                    <div class="service-item">
+                        <i class="fas fa-gem service-icon"></i>
+                        <h4 class="fw-bold h5 text-uppercase mb-3">Venta Exclusiva</h4>
+                        <p class="small text-muted">Acceso a colecciones limitadas de porcelanatos pulidos, satinados y rústicos de gran formato.</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-item">
+                        <i class="fas fa-drafting-compass service-icon"></i>
+                        <h4 class="fw-bold h5 text-uppercase mb-3">Cómputos Métricos</h4>
+                        <p class="small text-muted">Asesoría técnica para el cálculo preciso de material, evitando desperdicios innecesarios.</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-item">
+                        <i class="fas fa-truck-loading service-icon"></i>
+                        <h4 class="fw-bold h5 text-uppercase mb-3">Logística Segura</h4>
+                        <p class="small text-muted">Transporte especializado para asegurar que cada pieza llegue en perfectas condiciones a su obra.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROMOS -->
+<div id="promo" class="row justify-content-center mt-5">
+    <div class="col-lg-12">
+        <div class="promo-container shadow-lg" data-aos="zoom-in" style="background: var(--dark); border-radius: 15px; overflow: hidden; position: relative;">
+            <div class="row g-0 align-items-center">
+                <!-- Columna de Texto Promocional -->
+                <div class="col-md-4 p-5 text-white">
+                    <span class="badge mb-3" style="background: var(--gold); letter-spacing: 2px;">OFERTAS LIMITADAS</span>
+                    <h3 class="fw-bold h2 mb-4" style="letter-spacing: 2px;">PROMOS <br>TEMPORADA</h3>
+                    <p class="small opacity-75 mb-4">Aprovecha descuentos exclusivos en nuestras colecciones seleccionadas de porcelanatos y revestimientos de gran formato.</p>
+                    <a href="https://wa.me/tu-numero" class="btn-lux" style="background: var(--gold); color: white; border: none; padding: 12px 30px;">Consultar Disponibilidad</a>
+                </div>
+                
+                <!-- Columna del Carrusel de Imágenes -->
+                <div class="col-md-8">
+                    <div id="promoCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                        <!-- Indicadores -->
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#promoCarousel" data-bs-slide-to="0" class="active"></button>
+                            <button type="button" data-bs-target="#promoCarousel" data-bs-slide-to="1"></button>
+                            <button type="button" data-bs-target="#promoCarousel" data-bs-slide-to="2"></button>
+                        </div>
+
+                        <div class="carousel-inner">
+                            <!-- Promo 1 -->
+                            <div class="carousel-item active" data-bs-interval="4000">
+                                <div class="promo-img-wrapper" style="height: 450px; position: relative;">
+                                    <img src="img/promo1.jpg" class="d-block w-100 h-100" alt="Promoción 1" style="object-fit: cover;">
+                                    <div class="promo-tag">20% OFF</div>
+                                </div>
+                            </div>
+                            <!-- Promo 2 -->
+                            <div class="carousel-item" data-bs-interval="4000">
+                                <div class="promo-img-wrapper" style="height: 450px; position: relative;">
+                                    <img src="img/promo2.jpg" class="d-block w-100 h-100" alt="Promoción 2" style="object-fit: cover;">
+                                    <div class="promo-tag">ÚLTIMAS PIEZAS</div>
+                                </div>
+                            </div>
+                            <!-- Promo 3 -->
+                            <div class="carousel-item" data-bs-interval="4000">
+                                <div class="promo-img-wrapper" style="height: 450px; position: relative;">
+                                    <img src="img/promo3.jpg" class="d-block w-100 h-100" alt="Promoción 3" style="object-fit: cover;">
+                                    <div class="promo-tag">NUEVA COLECCIÓN</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Controles -->
+                        <button class="carousel-control-prev" type="button" data-bs-target="#promoCarousel" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#promoCarousel" data-bs-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+        </div>
+    </section>
+
+
+    <!-- Nosotros -->
+    <section id="nosotros">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="about-img-box">
+                        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1200&q=80" class="img-fluid shadow-lg" alt="Showroom Ceramikos">
+                    </div>
+                </div>
+                <div class="col-lg-6 mt-5 mt-lg-0 ps-lg-5" data-aos="fade-left">
+                    <h6 class="text-gold fw-bold text-uppercase mb-3" style="letter-spacing: 5px; color: var(--gold);">Nuestra Historia</h6>
+                    <h2 class="display-5 fw-bold text-uppercase mb-4">Referentes de Lujo en <span style="color: var(--gold);">Puerto Ordaz</span></h2>
+                    <p class="lead text-muted mb-4">Desde nuestra fundación, en Ceramikos nos hemos dedicado a la búsqueda incansable de la perfección estética y funcional.</p>
+                    <p class="mb-4">No somos solo una tienda de revestimientos; somos el socio estratégico de arquitectos, constructores y amantes del buen diseño. Nuestra selección incluye piezas importadas de Italia, España y las mejores canteras locales, asegurando que cada proyecto sea una obra de arte única.</p>
+                    <div class="row g-4 mt-2">
+                        <div class="col-6">
+                            <h3 class="h2 fw-bold mb-0">+15</h3>
+                            <p class="small text-uppercase mb-0" style="color: var(--gold);">Años de Trayectoria</p>
+                        </div>
+                        <div class="col-6">
+                            <h3 class="h2 fw-bold mb-0">500+</h3>
+                            <p class="small text-uppercase mb-0" style="color: var(--gold);">Proyectos Realizados</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios -->
+
+
+    <!-- SECCIÓN DIVISORIA PARALLAX 1 -->
+ <section class="parallax-divider parallax-bg" style="background-image: url('img/carousel1.png');">
+    <div class="parallax-overlay"></div>
+    <div class="container" data-aos="fade-up">
+        <h2 class="display-5 fw-bold text-uppercase mb-3" style="letter-spacing: 5px;">Detalles que Inspiran</h2>
+        <p class="lead fw-light" style="letter-spacing: 2px;">La perfección no es un detalle, los detalles hacen la perfección.</p>
+    </div>
+</section>
+
+    <!-- Galería -->
+    <section id="galeria">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Nuestros productos</h2>
+                <p>Explore una selección de espacios diseñados con nuestros materiales premium.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6" data-aos="zoom-in">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=80" alt="Baño Lujo">
+                        <div class="gallery-overlay">
+                            <h5 class="fw-bold text-uppercase">Baños de Vanguardia</h5>
+                            <p class="small">Uso de mármoles de gran formato para continuidad visual.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=80" alt="Cocina Minimalista">
+                        <div class="gallery-overlay">
+                            <h5 class="fw-bold text-uppercase">Cocinas de Autor</h5>
+                            <p class="small">Superficies resistentes a altas temperaturas y manchas.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=800&q=80" alt="Salón Amplio">
+                        <div class="gallery-overlay">
+                            <h5 class="fw-bold text-uppercase">Salones Majestuosos</h5>
+                            <p class="small">Pulidos espejo que amplifican la iluminación natural.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-12" data-aos="zoom-in">
+                    <div class="gallery-item" style="height: 450px;">
+                        <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1200&q=80" alt="Exteriores">
+                        <div class="gallery-overlay">
+                            <h5 class="fw-bold text-uppercase">Exteriores Resistentes</h5>
+                            <p class="small">Antideslizantes con estética de piedra natural.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-12" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="gallery-item" style="height: 450px;">
+                        <img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=1200&q=80" alt="Escaleras">
+                        <div class="gallery-overlay">
+                            <h5 class="fw-bold text-uppercase">Detalles en Escaleras</h5>
+                            <p class="small">Piezas especiales y cortes a medida.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DIVISORIA PARALLAX 2 -->
+  <section class="parallax-divider parallax-bg" style="background-image: url('img/historia.jpg');">
+    <div class="parallax-overlay"></div>
+        <div class="container" data-aos="fade-up">
+            <h2 class="display-5 fw-bold text-uppercase mb-3" style="letter-spacing: 5px;">Calidad Insuperable</h2>
+            <p class="lead fw-light" style="letter-spacing: 2px;">Importamos directamente desde las mejores canteras del mundo.</p>
+        </div>
+    </section>
+
+    <!-- Promos -->
+    <section id="promos" class="bg-light">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Colecciones Destacadas</h2>
+                <p>Novedades y piezas exclusivas disponibles para entrega inmediata en nuestro showroom.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6" data-aos="fade-up">
+                    <div class="promo-card">
+                        <div class="promo-img-container">
+                            <img src="img/promo1.jpg" alt="Producto 1">
+                        </div>
+                        <div class="promo-content text-center">
+                            <span class="badge-promo">Nuevo Ingreso</span>
+                            <h4 class="h5 fw-bold text-uppercase mb-3">Symphony Grey Pulido</h4>
+                            <p class="small text-muted mb-4">Porcelanato de gran formato 120x60cm con veteado orgánico.</p>
+                            <a href="#contacto" class="btn-lux py-2 px-4">Pedir Cotización</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="promo-card">
+                        <div class="promo-img-container">
+                            <img src="img/promo2.jpg" alt="Producto 2">
+                        </div>
+                        <div class="promo-content text-center">
+                            <span class="badge-promo">Alta Gama</span>
+                            <h4 class="h5 fw-bold text-uppercase mb-3">Grifería Black Matte</h4>
+                            <p class="small text-muted mb-4">Set completo para baño con acabado electrostático de alta resistencia.</p>
+                            <a href="#contacto" class="btn-lux py-2 px-4">Pedir Cotización</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="promo-card">
+                        <div class="promo-img-container">
+                            <img src="img/promo3.jpg" alt="Producto 3">
+                        </div>
+                        <div class="promo-content text-center">
+                            <span class="badge-promo">Tendencia 2026</span>
+                            <h4 class="h5 fw-bold text-uppercase mb-3">Oak Nature Porcelánico</h4>
+                            <p class="small text-muted mb-4">La calidez de la madera con la durabilidad eterna de la cerámica.</p>
+                            <a href="#contacto" class="btn-lux py-2 px-4">Pedir Cotización</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Preguntas Frecuentes -->
+    <section id="faq">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Preguntas Frecuentes</h2>
+                <p>Todo lo que necesita saber antes de realizar su inversión en revestimientos.</p>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-9" data-aos="fade-up">
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item shadow-sm">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f1">
+                                    ¿Hacen envíos a nivel nacional?
+                                </button>
+                            </h2>
+                            <div id="f1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body small text-muted">
+                                    Sí, realizamos envíos a todo el territorio nacional. Contamos con alianzas logísticas especializadas en el manejo de material frágil para garantizar que cada caja llegue en perfecto estado hasta la puerta de su obra o domicilio.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item shadow-sm">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f2">
+                                    ¿Cuál es la diferencia entre un porcelanato pulido y uno satinado?
+                                </button>
+                            </h2>
+                            <div id="f2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body small text-muted">
+                                    El porcelanato pulido tiene un acabado brillante tipo espejo, ideal para interiores elegantes y con gran iluminación. El satinado tiene un acabado sedoso al tacto sin brillo intenso, siendo mucho más resistente a las rayas y manchas, ideal para zonas de alto tráfico.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item shadow-sm">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f3">
+                                    ¿Venden pegamentos y aditivos especiales?
+                                </button>
+                            </h2>
+                            <div id="f3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body small text-muted">
+                                    Ofrecemos una gama completa de pegamentos de alta adherencia específicos para grandes formatos, así como fraguas epóxicas y juntas de dilatación para asegurar una instalación profesional y duradera.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item shadow-sm">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f4">
+                                    ¿Cómo puedo solicitar un presupuesto personalizado?
+                                </button>
+                            </h2>
+                            <div id="f4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body small text-muted">
+                                    Puede enviarnos sus planos o medidas a través de nuestro formulario de contacto o vía WhatsApp. Uno de nuestros asesores técnicos le contactará en menos de 24 horas hábiles.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Division -->
+
+  <section class="parallax-divider parallax-bg" style="background-image: url('img/carousel6.jpg');">
+    <div class="parallax-overlay"></div>
+        <div class="container" data-aos="fade-up">
+            <h2 class="display-5 fw-bold text-uppercase mb-3" style="letter-spacing: 5px;">Calidad Insuperable</h2>
+            <p class="lead fw-light" style="letter-spacing: 2px;">Importamos directamente desde las mejores canteras del mundo.</p>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-5" data-aos="fade-right">
+                    <div class="contact-info-box shadow-sm">
+                        <h6 class="text-gold fw-bold text-uppercase mb-4" style="letter-spacing: 5px; color: var(--gold);">Hablemos</h6>
+                        <h2 class="fw-bold text-uppercase mb-5">Conecte con <br>Nuestros Expertos</h2>
+                        
+                        <div class="mb-4">
+                            <p class="mb-1 fw-bold"><i class="fas fa-map-marker-alt me-2" style="color: var(--gold);"></i> Showroom PZO</p>
+                            <p class="small text-muted">C.C. Las Cúpulas, Piso 2, Av. Unare, Puerto Ordaz, Edo. Bolívar.</p>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <p class="mb-1 fw-bold"><i class="fas fa-phone-alt me-2" style="color: var(--gold);"></i> Teléfonos</p>
+                            <p class="small text-muted">+58 412 123 4567 / +58 286 923 0000</p>
+                        </div>
+
+                        <div class="mb-5">
+                            <p class="mb-1 fw-bold"><i class="fas fa-clock me-2" style="color: var(--gold);"></i> Horario de Atención</p>
+                            <p class="small text-muted">Lunes a Viernes: 8:30 AM - 5:30 PM<br>Sábados: 9:00 AM - 1:00 PM</p>
+                        </div>
+
+                        <div class="pt-4 border-top">
+                            <p class="small text-uppercase fw-bold mb-3">Redes Sociales</p>
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7" data-aos="fade-left">
+                    <div class="p-4 p-md-5">
+                        <h3 class="fw-bold text-uppercase mb-4">Envíenos un Mensaje</h3>
+                        <p class="text-muted mb-5">Complete el formulario y nos pondremos en contacto con usted para brindarle la mejor asesoría técnica.</p>
+                        <form class="row g-4" onsubmit="event.preventDefault();">
+                            <div class="col-md-6">
+                                <label class="small text-uppercase fw-bold mb-2">Nombre y Apellido</label>
+                                <input type="text" class="form-control rounded-0 py-3 bg-light border-0" placeholder="Ej. Juan Pérez">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="small text-uppercase fw-bold mb-2">Correo Electrónico</label>
+                                <input type="email" class="form-control rounded-0 py-3 bg-light border-0" placeholder="juan@ejemplo.com">
+                            </div>
+                            <div class="col-12">
+                                <label class="small text-uppercase fw-bold mb-2">Asunto</label>
+                                <select class="form-select rounded-0 py-3 bg-light border-0">
+                                    <option selected disabled>Seleccione una opción</option>
+                                    <option>Presupuesto</option>
+                                    <option>Asesoría Técnica</option>
+                                    <option>Consulta de Stock</option>
+                                    <option>Otros</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label class="small text-uppercase fw-bold mb-2">Mensaje</label>
+                                <textarea class="form-control rounded-0 py-3 bg-light border-0" rows="5" placeholder="Describa su proyecto o consulta..."></textarea>
+                            </div>
+                            <div class="col-12 mt-5">
+                                <button type="submit" class="btn-lux w-100">Enviar Solicitud de Información</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+<!-- Footer Actualizado -->
+<footer class="py-5 bg-dark text-light" style="border-top: 4px solid #c5a059;"> <div class="container">
+        <div class="row gy-4 mb-5">
+            <div class="col-lg-4 col-md-6 text-center text-md-start">
+                <div class="d-flex align-items-center justify-content-center justify-content-md-start mb-3">
+                    <img src="img/avatar_positivo.jpg" alt="Logo" style="height: 45px; border-radius: 4px; margin-right: 12px;">
+                    <h4 class="fw-bold mb-0 text-white" style="letter-spacing: 3px;">CERAMIKOS</h4>
+                </div>
+                <p class="small opacity-75 pe-lg-4">
+                    Transformar espacios con materiales de alta gama. Curaduría experta en revestimientos para arquitectos y entusiastas del diseño.
+                </p>
+            </div>
+
+            <div class="col-lg-2 col-md-6 text-center text-md-start">
+                <h6 class="text-white fw-bold mb-3">Explorar</h6>
+                <ul class="list-unstyled small opacity-75">
+                    <li class="mb-2"><a href="#" class="text-decoration-none text-light hover-gold">Catálogo</a></li>
+                    <li class="mb-2"><a href="#" class="text-decoration-none text-light hover-gold">Proyectos</a></li>
+                    <li class="mb-2"><a href="#" class="text-decoration-none text-light hover-gold">Ubicación</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-6 text-center text-md-start">
+                <h6 class="text-white fw-bold mb-3">Contacto</h6>
+                <ul class="list-unstyled small opacity-75">
+                    <li class="mb-2"><i class="fas fa-phone-alt me-2"></i> +58 414 1234567</li>
+                    <li class="mb-2"><i class="fas fa-map-marker-alt me-2"></i> Puerto Ordaz, Venezuela</li>
+                    <li class="mb-2"><i class="far fa-envelope me-2"></i> ventas@ceramikos.com</li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-6 text-center text-md-start">
+                <h6 class="text-white fw-bold mb-3">Síguenos</h6>
+                <div class="d-flex justify-content-center justify-content-md-start gap-3">
+                    <a href="#" class="btn btn-outline-light btn-sm rounded-circle social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="btn btn-outline-light btn-sm rounded-circle social-icon"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="btn btn-outline-light btn-sm rounded-circle social-icon"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="pt-4 border-top border-secondary text-center">
+            <p class="small mb-0 opacity-50">
+                © 2026 Ceramikos C.A. | RIF: J-12345678-9 | Todos los derechos reservados.
+            </p>
+        </div>
+    </div>
+</footer>
+
+    <!-- Scripts Finales -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        // 1. Inicializar Animaciones AOS
+        AOS.init({
+            duration: 1000,
+            once: true,
+            easing: 'ease-in-out',
+            offset: 100
+        });
+
+
+        // 3. Cambio de estilo del Navbar al hacer scroll
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                nav.style.padding = '10px 0';
+                nav.style.boxShadow = '0 10px 30px rgba(0,0,0,0.1)';
+            } else {
+                nav.style.padding = '20px 0';
+                nav.style.boxShadow = 'none';
+            }
+        });
+    </script>
+</body>
+</html>
